@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Duggu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="min-h-screen bg-neutral-900 text-white overflow-x-hidden">
+    <div class="container mx-auto flex min-h-screen w-full max-w-3xl flex-col px-4">
+
+      <main class="min-h-0 flex-1 overflow-y-auto py-6" id="chat-container">
+        <!-- User message -->
+        
+
+        <!-- Assistant message -->
+        <!-- <div class="max-w-fit pl-30">
+          i am fine
+        </div> -->
+      </main>
+
+      <!-- Bottom text area -->
+      <div class="w-full shrink-0 rounded-xl bg-neutral-800 p-3 mb-4">
+        <textarea class="w-full bg-transparent outline-none resize-none"
+          name="user_input" id="user_input"></textarea>
+
+        <div class="flex items-center justify-end">
+          <button
+            id="ask_btn"
+            class="bg-white text-black px-4 py-1 rounded-full cursor-pointer hover:bg-gray-300">
+            Ask
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

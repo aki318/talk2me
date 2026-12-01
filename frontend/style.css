@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #202123;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 260px;
+    background: #171717;
+    color: #ffffff;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 8px 25px;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.new-chat {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.new-chat:hover,
+.history-item:hover {
+    background: #303030;
+}
+
+.history-title {
+    font-size: 12px;
+    color: #999;
+    margin: 25px 10px 12px;
+}
+
+.history-item {
+    padding: 11px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.profile {
+    margin-top: auto;
+    padding: 13px 10px;
+    border-top: 1px solid #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    background: #2563eb;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 14px;
+}
+
+.profile-name {
+    font-size: 13px;
+}
+
+/* Main content */
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    position: relative;
+}
+
+.topbar {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.topbar h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.topbar button {
+    border: none;
+    background: transparent;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Chat area */
+
+.chat-area {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.welcome {
+    text-align: center;
+    max-width: 650px;
+    width: 100%;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* Suggestion cards */
+
+.suggestions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.suggestion {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 17px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.suggestion:hover {
+    background: #f7f7f7;
+    border-color: #bbb;
+}
+
+.suggestion h4 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.suggestion p {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+}
+
+/* Message input */
+
+.input-wrapper {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 15px 20px 10px;
+}
+
+.input-box {
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 13px 15px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.input-box textarea {
+    flex: 1;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: inherit;
+    font-size: 15px;
+    min-height: 25px;
+    max-height: 120px;
+    padding: 4px;
+}
+
+.send-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #202123;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background: #444;
+}
+
+.disclaimer {
+    text-align: center;
+    color: #999;
+    font-size: 11px;
+    padding: 8px 10px 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+    .sidebar {
+        display: none;
+    }
+
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+    .suggestions {
+        grid-template-columns: 1fr;
+    }
+
+    .input-wrapper {
+        padding: 12px;
+    }
+}

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Chat with Duggu, The great</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="app">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="logo">My AI</div>
+                    <span>✦</span>
+                </div>
+
+                <button class="new-chat">＋ &nbsp; New Chat</button>
+
+                <p class="history-title">Recent Chats</p>
+
+                <div class="history-item">Explain JavaScript promises</div>
+                <div class="history-item">Latest technology news</div>
+                <div class="history-item">What is Laravel service pattern?</div>
+                <div class="history-item">Node.js interview questions</div>
+
+                <div class="profile">
+                    <div class="avatar">A</div>
+                    <div class="profile-name">My Account</div>
+                </div>
+
+            </aside>
+
+            <!-- Main section -->
+            <main class="main">
+                <header class="topbar">
+                    <h3>My AI Assistant</h3>
+                    <button>New conversation</button>
+                </header>
+
+                <!-- Chat area -->
+                <section class="chat-area">
+                    <div class="welcome">
+                        <h1>How can I help you today?</h1>
+
+                        <p>Ask me anything. I'm here to help you learn, explore and solve problems.</p>
+
+                        <div class="suggestions">
+                            <div class="suggestion">
+                                <h4>💻 Programming</h4>
+                                <p>Help me understand JavaScript concepts</p>
+                            </div>
+
+                            <div class="suggestion">
+                                <h4>🌐 Web Search</h4>
+                                <p>Find the latest technology updates</p>
+                            </div>
+
+                            <div class="suggestion">
+                                <h4>🧠 Learn Something</h4>
+                                <p>Explain artificial intelligence</p>
+                            </div>
+
+                            <div class="suggestion">
+                                <h4>✍️ Writing</h4>
+                                <p>Help me write a professional email</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Input section -->
+                <div class="input-wrapper">
+                    <div class="input-box">
+                        <textarea rows="3" cols="3" placeholder="My AI Assistant..." name="user_prompt" id="user_prompt"></textarea>
+
+                        <button class="send-btn" id="send_prompt" name="send_prompt">↑</button>
+                    </div>
+
+                    <p class="disclaimer">
+                        AI can make mistakes. Please verify important information.
+                    </p>
+                </div>
+            </main>
+        </div>
+
+        <script src="script.js"></script>
+        
+    </body>
+</html>
