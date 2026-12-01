@@ -23,6 +23,10 @@ app.use(express.json());
 // Serve frontend folder
 app.use(express.static(path.join(__dirname, "frontend")));
 
+app.get("/", (req, res) => {
+    res.send("Express API is running on Vercel!");
+});
+
 app.post("/chat", async (req, res, next) =>{
     if(!req.body || typeof req.body !== "object" || Array.isArray(req.body)){
         return res.status(400).json({
