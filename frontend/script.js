@@ -1,4 +1,5 @@
-const URL = "http://localhost:8000/chat";
+// const URL = "http://localhost:8000/chat";
+const URL = "https://talk2me-swart.vercel.app/chat";
 
 let input = document.querySelector("#user_input");
 const askBtn = document.querySelector("#ask_btn");
